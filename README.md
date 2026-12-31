@@ -27,6 +27,8 @@ Currently leading AI governance infrastructure at Pepper Ireland, including over
 **🤖 AI & Governance**
 Practical resources for organisations navigating responsible AI adoption, use case prioritisation, and governance frameworks aligned to the EU AI Act and NIST AI RMF.
 
+**[ISO 42001 Visual Library](https://nelsambrose.github.io/ISO-42001-Visual-Library/)** - Free ISO/IEC 42001 infographics and plain-English guides to AI management systems. [GitHub repository](https://github.com/nelsambrose/ISO-42001-Visual-Library).
+
 **🏛️ Enterprise Architecture**
 Visual libraries and reference material covering TOGAF, the ADM cycle, capability assessment, and financial IT architecture principles.
 
